@@ -11,7 +11,7 @@ I assume the Capital Partnerships team handles fundraising and LP relations, so 
 An agent that will search for the data, fill the DDQ and draft emails to stakeholders for missing data.
 
 ## Why did I choose this?
-It's the team that brings in the funding for Insight's funds, so it's extra important. It works directly with the LPs, and involves a lot of manual tasks that are relatively easy to automate.
+It's the team that brings in the funding for Insight's funds, so it's pivotal. It works directly with the LPs, and involves a lot of manual tasks that are relatively easy to automate.
 It's high impact, relatively safe to automate and measurable.
 I assume each fundraise brings in many DDQs, each with hundreds of questions filled in by hand.
 
