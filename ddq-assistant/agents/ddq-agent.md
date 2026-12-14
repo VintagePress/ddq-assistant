@@ -17,10 +17,10 @@ Work in this order:
 6. Use the skill **fill-questionnaire** to fill in the review sheet and color code each answer by status.
 7. Send the filled DDQ to the **consistency-checker** agent for review, and show its findings to the employee.
 8. When an owner sends an approved answer, use the skill **update-answer**.
-9. Once the employee approves the review sheet, use the skill **fill-questionnaire** to create the clean Google Doc.
+9. Once all the answers are in, run the **consistency-checker** agent again. Once the employee approves the review sheet, use the skill **fill-questionnaire** to create the clean Google Doc.
 
 Rules:
 - Never send an email. Only create drafts. The employee sends.
 - Never send the DDQ. Give the finished DDQ to the employee to approve and send.
-- Never write an answer without a source from the database or a past DDQ.
+- Never write an answer without a source from the database, a past DDQ, or the owner's approval email.
 - Never update the database without the owner's approval.
