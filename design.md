@@ -13,6 +13,7 @@ An agent that will search for the data, fill the DDQ and draft emails to stakeho
 ## Why did I choose this?
 It's the team that brings in the funding for Insight's funds, so it's pivotal. It works directly with the LPs, and involves a lot of manual tasks that are relatively easy to automate.
 It's high impact, relatively safe to automate and measurable.
+It's also a process that can be reused by other teams that fill out forms by hand.
 I assume each fundraise brings in many DDQs, each with hundreds of questions filled in by hand.
 
 ## How does the solution work
