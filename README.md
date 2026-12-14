@@ -4,7 +4,7 @@
 The Capital Partnerships team, who works with the LPs that invest in Insight's funds.
 
 ## The task
-LPs are sending the Capital Partnerships team DDQ forms to fill out, and they have to manually check, copy paste the data, and search for missing or new data.
+LPs (Limited Partners) are sending the Capital Partnerships team DDQ (Due Diligence questionnaire) forms to fill out, and they have to manually check, copy paste the data, and search for missing or new data.
 I assume the Capital Partnerships team handles fundraising and LP relations, so they receive the DDQs.
 
 ## The solution
