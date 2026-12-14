@@ -51,7 +51,7 @@ for row in rows(data.get("tool_input", {})):
     status = row[i].lower()
     source = row[i + 1] if i + 1 < len(row) else ""
     if answer and not source:
-        deny(f"{q} has an answer with no source. Every answer needs a source from the database or a past DDQ.")
+        deny(f"{q} has an answer with no source. Every answer needs a source from the database, a past DDQ, or the owner's approval email.")
     if status == "waiting on owner" and answer:
         deny(f"{q} is waiting on its owner, so it can't have an answer yet.")
 
