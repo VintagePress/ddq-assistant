@@ -1,0 +1,23 @@
+{
+  "name": "ddq-assistant",
+  "displayName": "DDQ Assistant",
+  "version": "0.1.0",
+  "description": "Fills LP due diligence questionnaires (DDQs) for the Capital Partnerships team from the database and past DDQs, and drafts emails to owners for missing answers. It never sends anything.",
+  "author": {
+    "name": "Nadav Presser"
+  },
+  "userConfig": {
+    "database_sheet_id": {
+      "type": "string",
+      "title": "DDQ database (Google Sheet ID)",
+      "description": "The Google Sheet that holds the approved answers",
+      "required": true
+    },
+    "past_ddqs_folder_id": {
+      "type": "string",
+      "title": "Past DDQs (Google Drive folder ID)",
+      "description": "The Drive folder with DDQs that were already sent",
+      "required": true
+    }
+  }
+}
