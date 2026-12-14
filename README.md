@@ -52,7 +52,7 @@ The main agent, a consistency checker agent, 6 Skills, 3 hooks.
 The solution uses 3 connectors (Gmail, Drive, Sheets). I assume Insight uses Google Workspace and that IT already approved these connectors in Claude.
 
 ## How to measure
-The goal is to take a 100% manual process and make it only 20% manual. That's my assumption of how much is left after the agent fills what it can. The real target is set from the baseline we take at the start of the pilot.
+The target is set from the baseline we take at the start of the pilot.
 
 1. Compare time to fill a questionnaire before and after.
 2. Count the number of answers taken automatically from the database.
