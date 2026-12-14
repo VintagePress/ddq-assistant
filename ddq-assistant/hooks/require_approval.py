@@ -48,6 +48,8 @@ if database_id not in json.dumps(tool_input):
 
 if data.get("tool_name", "").endswith("batch_clear_values"):
     deny("Answers can't be cleared from the database. Ask the owner to approve a change instead.")
+if data.get("tool_name", "").endswith("update_spreadsheet"):
+    deny("The database can't be edited this way. Write the whole row, with who approved it and the date.")
 
 # Every write to the database must be a whole row, so the approver and date
 # are always written with the answer (a single cell can't slip through).
