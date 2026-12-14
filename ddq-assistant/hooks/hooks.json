@@ -1,0 +1,19 @@
+{
+  "hooks": {
+    "PreToolUse": [
+      {
+        "matcher": "mcp__.*(send_message|send_email|send_draft|reply|forward)",
+        "hooks": [
+          { "type": "command", "command": "python3 \"${CLAUDE_PLUGIN_ROOT}/hooks/block_send.py\"" }
+        ]
+      },
+      {
+        "matcher": "mcp__.*(update_values|append_values|update_spreadsheet|update_formulas|batch_clear_values)",
+        "hooks": [
+          { "type": "command", "command": "python3 \"${CLAUDE_PLUGIN_ROOT}/hooks/require_source.py\"" },
+          { "type": "command", "command": "python3 \"${CLAUDE_PLUGIN_ROOT}/hooks/require_approval.py\"" }
+        ]
+      }
+    ]
+  }
+}
